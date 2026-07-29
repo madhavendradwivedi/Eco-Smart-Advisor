@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Data Design</title>
+<link rel="stylesheet" href="../assets/chrome.css" />
+</head>
+<body>
+<div class="slide-container">
+
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:80px; width:1200px; z-index:10;">
+    <div class="eyebrow">13 · Data Design</div>
+    <h1 style="font-size:96px; line-height:0.95; font-weight:700; margin-top:18px; letter-spacing:-0.02em;">
+      The JSON <em style="color:var(--accent-leaf);">schema</em>.
+    </h1>
+  </div>
+
+  <!-- LEFT: schema field list -->
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:380px; width:780px; z-index:10;">
+    <p style="font-size:18px; color:var(--ink-500); margin:0 0 18px; letter-spacing:0.18em; text-transform:uppercase;">Each waste item stores</p>
+
+    <div style="margin-top:8px; border-top:2px solid var(--ink-900);">
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">01</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Name</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">string</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">02</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Category</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">enum: recyclable | compostable | e-waste | landfill | reusable</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">03</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Disposal Method</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">string (instructions)</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">04</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Environmental Impact</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">string (explanation)</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">05</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Eco-friendly Alternative</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">string (swap suggestion)</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">06</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Eco-Score</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">int: 1–10</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:60px 1fr; gap:24px; padding:18px 0;">
+        <div style="font-family:var(--font-mono); font-size:18px; color:var(--accent-leaf); font-weight:700;">07</div>
+        <div>
+          <p style="font-family:var(--font-display); font-size:22px; color:var(--ink-900); margin:0; font-weight:600;">Image Path</p>
+          <p style="font-size:15px; color:var(--ink-500); margin:4px 0 0; font-family:var(--font-mono);">string (optional)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: JSON example block -->
+  <div data-object="true" data-object-type="shape"
+       style="position:absolute; left:940px; top:380px; width:890px; height:600px;
+              background:var(--ink-900); z-index:5;"></div>
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:980px; top:420px; width:830px; z-index:10;">
+    <p style="font-size:13px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(245,241,234,0.55); margin:0;">waste.json · one record</p>
+    <div style="margin-top:24px;">
+      <p style="font-family:var(--font-mono); font-size:20px; color:#FAF7F1; margin:0; line-height:1.7;">
+        {<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;name&quot;</span>: <span style="color:#E5B96F;">&quot;Plastic Bottle&quot;</span>,<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;category&quot;</span>: <span style="color:#E5B96F;">&quot;Recyclable&quot;</span>,<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;disposal&quot;</span>: <span style="color:#E5B96F;">&quot;Rinse, crush, place in dry-waste bin.&quot;</span>,<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;impact&quot;</span>: <span style="color:#E5B96F;">&quot;Takes 450 yrs to decompose.&quot;</span>,<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;alternative&quot;</span>: <span style="color:#E5B96F;">&quot;Use a steel water bottle.&quot;</span>,<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;eco_score&quot;</span>: <span style="color:#C28EFA;">6</span>,<br/>
+        &nbsp;&nbsp;<span style="color:#88C5A0;">&quot;image&quot;</span>: <span style="color:#E5B96F;">&quot;static/plastic.png&quot;</span><br/>
+        }
+      </p>
+    </div>
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
+</body>
+</html>

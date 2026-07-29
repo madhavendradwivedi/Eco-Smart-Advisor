@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "format": "html",
+  "metadata": {
+    "title": "EcoSmart Waste Advisor — Internship Report I",
+    "description": "A web-based waste identification and disposal guidance system — Internship I presentation",
+    "author": "Madhavendra Kumar Dwivedi"
+  },
+  "canvas": {"width": 1920, "height": 1080},
+  "playlist": [
+    "01-cover.html",
+    "02-abstract.html",
+    "03-introduction.html",
+    "04-motivation.html",
+    "05-problem-statement.html",
+    "06-objectives.html",
+    "07-literature-review.html",
+    "08-research-gap.html",
+    "09-waste-rules-india.html",
+    "10-system-architecture.html",
+    "11-methodology.html",
+    "12-technologies.html",
+    "13-data-design.html",
+    "14-key-features.html",
+    "15-color-codes.html",
+    "16-challenges.html",
+    "17-results.html",
+    "18-statistics-dashboard.html",
+    "19-future-scope.html",
+    "20-conclusion.html"
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Challenges Faced</title>
+<link rel="stylesheet" href="../assets/chrome.css" />
+</head>
+<body>
+<div class="slide-container">
+
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:80px; width:1200px; z-index:10;">
+    <div class="eyebrow">16 · Challenges Faced</div>
+    <h1 style="font-size:96px; line-height:0.95; font-weight:700; margin-top:18px; letter-spacing:-0.02em;">
+      What we had to <em style="color:var(--accent-rust);">fight through</em>.
+    </h1>
+  </div>
+
+  <!-- 5 challenge cards in 3+2 grid -->
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:380px; width:1740px; z-index:10;">
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:24px;">
+      <div style="background:var(--bg-paper); border:1px solid var(--rule); padding:34px 28px; border-left:5px solid var(--accent-rust);">
+        <p style="font-family:var(--font-mono); font-size:13px; color:var(--accent-rust); margin:0; letter-spacing:0.06em;">CHALLENGE 01</p>
+        <h3 style="font-family:var(--font-display); font-size:26px; color:var(--ink-900); margin:12px 0 0; font-weight:600; line-height:1.15;">JSON syntax errors</h3>
+        <p style="font-size:17px; color:var(--ink-700); margin:14px 0 0; line-height:1.5;">While expanding the dataset, stray commas and missing brackets broke the lookup.</p>
+      </div>
+      <div style="background:var(--bg-paper); border:1px solid var(--rule); padding:34px 28px; border-left:5px solid var(--accent-rust);">
+        <p style="font-family:var(--font-mono); font-size:13px; color:var(--accent-rust); margin:0; letter-spacing:0.06em;">CHALLENGE 02</p>
+        <h3 style="font-family:var(--font-display); font-size:26px; color:var(--ink-900); margin:12px 0 0; font-weight:600; line-height:1.15;">Image path mismatches</h3>
+        <p style="font-size:17px; color:var(--ink-700); margin:14px 0 0; line-height:1.5;">Local file paths changed between dev runs &mdash; the renderer would silently 404.</p>
+      </div>
+      <div style="background:var(--bg-paper); border:1px solid var(--rule); padding:34px 28px; border-left:5px solid var(--accent-rust);">
+        <p style="font-family:var(--font-mono); font-size:13px; color:var(--accent-rust); margin:0; letter-spacing:0.06em;">CHALLENGE 03</p>
+        <h3 style="font-family:var(--font-display); font-size:26px; color:var(--ink-900); margin:12px 0 0; font-weight:600; line-height:1.15;">HTML/CSS layout bugs</h3>
+        <p style="font-size:17px; color:var(--ink-700); margin:14px 0 0; line-height:1.5;">Small alignment and overflow issues across breakpoints &mdash; fixed via flex/grid tuning.</p>
+      </div>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:24px;">
+      <div style="background:var(--bg-paper); border:1px solid var(--rule); padding:34px 28px; border-left:5px solid var(--accent-rust);">
+        <p style="font-family:var(--font-mono); font-size:13px; color:var(--accent-rust); margin:0; letter-spacing:0.06em;">CHALLENGE 04</p>
+        <h3 style="font-family:var(--font-display); font-size:26px; color:var(--ink-900); margin:12px 0 0; font-weight:600; line-height:1.15;">Flask template rendering issues</h3>
+        <p style="font-size:17px; color:var(--ink-700); margin:14px 0 0; line-height:1.5;">Jinja template variables occasionally failed to propagate to the result page.</p>
+      </div>
+      <div style="background:var(--bg-paper); border:1px solid var(--rule); padding:34px 28px; border-left:5px solid var(--accent-rust);">
+        <p style="font-family:var(--font-mono); font-size:13px; color:var(--accent-rust); margin:0; letter-spacing:0.06em;">CHALLENGE 05</p>
+        <h3 style="font-family:var(--font-display); font-size:26px; color:var(--ink-900); margin:12px 0 0; font-weight:600; line-height:1.15;">Only local server &mdash; not yet public</h3>
+        <p style="font-size:17px; color:var(--ink-700); margin:14px 0 0; line-height:1.5;">Currently runs only on <span style="font-family:var(--font-mono);">localhost</span> &mdash; public deployment is future work.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer strip: how we solved them -->
+  <div data-object="true" data-object-type="shape"
+       style="position:absolute; left:90px; top:980px; width:1740px; height:60px;
+              background:var(--ink-900); z-index:5;"></div>
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:120px; top:1000px; width:1680px; z-index:10;">
+    <p style="font-family:var(--font-display); font-style:italic; font-size:20px; color:rgba(250,247,241,0.85); margin:0; line-height:1.4;">
+      &ldquo;Each issue taught us something about how a small, text-driven system behaves when pushed past its first draft.&rdquo;
+    </p>
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
+</body>
+</html>

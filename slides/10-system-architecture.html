@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>System Architecture</title>
+<link rel="stylesheet" href="../assets/chrome.css" />
+</head>
+<body>
+<div class="slide-container">
+
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:80px; width:1200px; z-index:10;">
+    <div class="eyebrow">10 · System Architecture</div>
+    <h1 style="font-size:84px; line-height:0.98; font-weight:700; margin-top:18px; letter-spacing:-0.015em;">
+      A clean <em style="color:var(--accent-leaf);">three-tier</em><br/>architecture.
+    </h1>
+  </div>
+
+  <!-- The 3 tiers diagram -->
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:380px; width:1740px; z-index:10;">
+    <p style="font-size:18px; color:var(--ink-500); margin:0 0 20px; letter-spacing:0.18em; text-transform:uppercase;">The 3 tiers</p>
+
+    <div style="display:grid; grid-template-columns:1fr 60px 1fr 60px 1fr; align-items:stretch; margin-top:14px;">
+
+      <!-- Tier 1 -->
+      <div style="background:var(--accent-leaf); padding:46px 36px; color:#FAF7F1;">
+        <p style="font-size:14px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(250,247,241,0.7); margin:0;">Tier 01</p>
+        <h3 style="font-family:var(--font-display); font-size:38px; color:#FAF7F1; margin:16px 0 0; font-weight:600; line-height:1.15;">Presentation</h3>
+        <p style="font-size:17px; color:rgba(250,247,241,0.85); margin:18px 0 0; line-height:1.5;">
+          The browser. What the user sees and clicks.
+        </p>
+        <div style="margin-top:30px; padding-top:22px; border-top:1px solid rgba(250,247,241,0.3);">
+          <p style="font-family:var(--font-mono); font-size:18px; color:#FAF7F1; margin:0; font-weight:600;">HTML5 · CSS3 · JavaScript</p>
+        </div>
+      </div>
+
+      <!-- arrow -->
+      <div style="display:flex; align-items:center; justify-content:center; font-size:36px; color:var(--ink-300); font-family:var(--font-display);">&#8594;</div>
+
+      <!-- Tier 2 -->
+      <div style="background:var(--accent-amber); padding:46px 36px;">
+        <p style="font-size:14px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(28,20,10,0.7); margin:0;">Tier 02</p>
+        <h3 style="font-family:var(--font-display); font-size:38px; color:#FAF7F1; margin:16px 0 0; font-weight:600; line-height:1.15;">Application</h3>
+        <p style="font-size:17px; color:rgba(250,247,241,0.9); margin:18px 0 0; line-height:1.5;">
+          The Python web server that handles requests and routes responses.
+        </p>
+        <div style="margin-top:30px; padding-top:22px; border-top:1px solid rgba(250,247,241,0.3);">
+          <p style="font-family:var(--font-mono); font-size:18px; color:#FAF7F1; margin:0; font-weight:600;">Flask (Python)</p>
+        </div>
+      </div>
+
+      <div style="display:flex; align-items:center; justify-content:center; font-size:36px; color:var(--ink-300); font-family:var(--font-display);">&#8594;</div>
+
+      <!-- Tier 3 -->
+      <div style="background:var(--ink-900); padding:46px 36px;">
+        <p style="font-size:14px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(245,241,234,0.6); margin:0;">Tier 03</p>
+        <h3 style="font-family:var(--font-display); font-size:38px; color:#FAF7F1; margin:16px 0 0; font-weight:600; line-height:1.15;">Data</h3>
+        <p style="font-size:17px; color:rgba(245,241,234,0.85); margin:18px 0 0; line-height:1.5;">
+          A single JSON file holding 50+ items and their full details.
+        </p>
+        <div style="margin-top:30px; padding-top:22px; border-top:1px solid rgba(245,241,234,0.3);">
+          <p style="font-family:var(--font-mono); font-size:18px; color:#FAF7F1; margin:0; font-weight:600;">JSON File</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Principle at bottom -->
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:920px; width:1700px; z-index:10;">
+    <p style="font-family:var(--font-display); font-style:italic; font-size:26px; color:var(--ink-700); margin:0; line-height:1.4;">
+      &ldquo;Clean separation of concerns — <strong style="font-style:normal; color:var(--ink-900);">one file, one job, one direction of dependency.</strong>&rdquo;
+    </p>
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
+</body>
+</html>

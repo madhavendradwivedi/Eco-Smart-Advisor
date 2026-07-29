@@ -1,0 +1,83 @@
+/* ============================================================
+   EcoSmart Waste Advisor — Shared Design System
+   Theme: grounded forest + cream + earth tones
+   SEMANTIC MAP (waste categories — must stay locked across slides):
+     --cat-recyclable: #2E7D32 (forest green)
+     --cat-compostable: #6D4C2A (earthy brown)
+     --cat-ewaste:  #C62828 (signal red)
+     --cat-landfill: #546E7A (slate grey)
+     --cat-reusable:  #1565C0 (deep blue)
+   ============================================================ */
+:root {
+  /* CORE PALETTE */
+  --bg-cream: #F5F1EA;
+  --bg-paper: #FAF7F1;
+  --ink-900:  #1B2A1F;
+  --ink-700:  #3A4A3E;
+  --ink-500:  #6B7A6E;
+  --ink-300:  #9EA89F;
+  --rule:     #D9D2C3;
+
+  /* ACCENT (restrained — <5% canvas) */
+  --accent-leaf: #2E7D32;
+  --accent-amber: #C7861F;
+  --accent-rust:  #B0463E;
+
+  /* SEMANTIC — CATEGORIES (LOCKED) */
+  --cat-recyclable:  #2E7D32;
+  --cat-compostable: #6D4C2A;
+  --cat-ewaste:      #C62828;
+  --cat-landfill:    #546E7A;
+  --cat-reusable:    #1565C0;
+
+  /* CHROME TOKENS */
+  --pad-edge: 90px;
+  --pad-edge-tight: 60px;
+  --gutter: 40px;
+
+  /* TYPE SCALE (1920x1080 base) */
+  --font-display: "Fraunces", "Source Serif 4", Georgia, serif;
+  --font-body:    "Inter", "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --font-mono:    "JetBrains Mono", "Menlo", monospace;
+}
+
+/* BASE */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; overflow: hidden; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink-900);
+  background: var(--bg-cream);
+  -webkit-font-smoothing: antialiased;
+}
+.slide-container {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--bg-cream);
+  font-family: var(--font-body);
+}
+
+/* TYPE RULES */
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); color: var(--ink-900); }
+p, li, span, div { font-family: var(--font-body); color: var(--ink-700); }
+
+/* REUSABLE EYEBROW */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-leaf);
+}
+
+/* REUSABLE HAIRLINE */
+.hairline {
+  position: absolute;
+  background: var(--rule);
+}
+
+/* RESET list styles for inline use */
+ul.reset, ol.reset { margin: 0; padding: 0; list-style: none; }

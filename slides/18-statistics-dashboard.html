@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Statistics Dashboard</title>
+<link rel="stylesheet" href="../assets/chrome.css" />
+</head>
+<body>
+<div class="slide-container">
+
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:80px; width:1200px; z-index:10;">
+    <div class="eyebrow">18 · Statistics Dashboard</div>
+    <h1 style="font-size:96px; line-height:0.95; font-weight:700; margin-top:18px; letter-spacing:-0.02em;">
+      The <em style="color:var(--accent-leaf);">dashboard</em>.
+    </h1>
+  </div>
+
+  <!-- LEFT: KPI cards stacked (compressed to fit canvas) -->
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:380px; width:560px; z-index:10;">
+    <p style="font-size:16px; color:var(--ink-500); margin:0 0 14px; letter-spacing:0.18em; text-transform:uppercase;">Top-level KPI cards</p>
+
+    <div style="background:var(--bg-paper); padding:16px 22px; border:1px solid var(--rule); border-left:5px solid var(--accent-leaf); margin-bottom:10px;">
+      <p style="font-size:12px; color:var(--accent-leaf); margin:0; letter-spacing:0.16em; text-transform:uppercase;">KPI 01</p>
+      <p style="font-family:var(--font-display); font-size:34px; font-weight:700; color:var(--ink-900); margin:4px 0 0; line-height:1;">Total items</p>
+      <p style="font-size:17px; color:var(--ink-700); margin:6px 0 0; line-height:1.35;">Total items stored in the database.</p>
+    </div>
+
+    <div style="background:var(--bg-paper); padding:16px 22px; border:1px solid var(--rule); border-left:5px solid var(--accent-amber); margin-bottom:10px;">
+      <p style="font-size:12px; color:var(--accent-amber); margin:0; letter-spacing:0.16em; text-transform:uppercase;">KPI 02</p>
+      <p style="font-family:var(--font-display); font-size:34px; font-weight:700; color:var(--ink-900); margin:4px 0 0; line-height:1;">Category counts</p>
+      <p style="font-size:17px; color:var(--ink-700); margin:6px 0 0; line-height:1.35;">Item counts grouped by each of the 5 categories.</p>
+    </div>
+
+    <div style="background:var(--bg-paper); padding:16px 22px; border:1px solid var(--rule); border-left:5px solid var(--cat-reusable); margin-bottom:10px;">
+      <p style="font-size:12px; color:var(--cat-reusable); margin:0; letter-spacing:0.16em; text-transform:uppercase;">KPI 03</p>
+      <p style="font-family:var(--font-display); font-size:34px; font-weight:700; color:var(--ink-900); margin:4px 0 0; line-height:1;">Interactions</p>
+      <p style="font-size:17px; color:var(--ink-700); margin:6px 0 0; line-height:1.35;">Tracks individual user lookup events.</p>
+    </div>
+
+    <div style="background:var(--ink-900); padding:16px 22px; border:1px solid var(--ink-900);">
+      <p style="font-size:12px; color:var(--accent-amber); margin:0; letter-spacing:0.16em; text-transform:uppercase;">KPI 04</p>
+      <p style="font-family:var(--font-display); font-size:34px; font-weight:700; color:#FAF7F1; margin:4px 0 0; line-height:1;">Awareness score</p>
+      <p style="font-size:17px; color:rgba(250,247,241,0.85); margin:6px 0 0; line-height:1.35;">A composite signal of how well users are learning.</p>
+    </div>
+  </div>
+
+  <!-- RIGHT: simulated dashboard -->
+  <div data-object="true" data-object-type="shape"
+       style="position:absolute; left:720px; top:380px; width:1110px; height:600px;
+              background:var(--bg-paper); border:1px solid var(--rule); z-index:5;"></div>
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:760px; top:420px; width:1050px; z-index:10;">
+    <p style="font-size:13px; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink-500); margin:0;">Dashboard · live preview</p>
+
+    <div style="margin-top:22px; display:grid; grid-template-columns:repeat(4,1fr); gap:14px;">
+      <div style="background:#FAF7F1; padding:18px 16px; border:1px solid var(--rule);">
+        <p style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-500); margin:0;">Items</p>
+        <p style="font-family:var(--font-display); font-size:34px; color:var(--ink-900); font-weight:700; margin:6px 0 0; line-height:1;">52</p>
+      </div>
+      <div style="background:#FAF7F1; padding:18px 16px; border:1px solid var(--rule);">
+        <p style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-500); margin:0;">Categories</p>
+        <p style="font-family:var(--font-display); font-size:34px; color:var(--ink-900); font-weight:700; margin:6px 0 0; line-height:1;">5</p>
+      </div>
+      <div style="background:#FAF7F1; padding:18px 16px; border:1px solid var(--rule);">
+        <p style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-500); margin:0;">Lookups</p>
+        <p style="font-family:var(--font-display); font-size:34px; color:var(--ink-900); font-weight:700; margin:6px 0 0; line-height:1;">128</p>
+      </div>
+      <div style="background:#FAF7F1; padding:18px 16px; border:1px solid var(--accent-amber);">
+        <p style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent-amber); margin:0;">Awareness</p>
+        <p style="font-family:var(--font-display); font-size:34px; color:var(--accent-amber); font-weight:700; margin:6px 0 0; line-height:1;">7.4</p>
+      </div>
+    </div>
+
+    <!-- Bar chart of categories -->
+    <p style="font-size:13px; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink-500); margin:32px 0 16px;">Items per category</p>
+    <div>
+      <div style="display:grid; grid-template-columns:120px 1fr 40px; align-items:center; gap:12px; margin-bottom:8px;">
+        <p style="font-size:14px; color:var(--ink-700); margin:0;">Recyclable</p>
+        <div style="height:18px; background:#EBE7DC; position:relative;"><div style="position:absolute; left:0; top:0; height:18px; width:60%; background:var(--cat-recyclable);"></div></div>
+        <p style="font-size:14px; color:var(--ink-700); margin:0; text-align:right;">15</p>
+      </div>
+      <div style="display:grid; grid-template-columns:120px 1fr 40px; align-items:center; gap:12px; margin-bottom:8px;">
+        <p style="font-size:14px; color:var(--ink-700); margin:0;">Compostable</p>
+        <div style="height:18px; background:#EBE7DC; position:relative;"><div style="position:absolute; left:0; top:0; height:18px; width:48%; background:var(--cat-compostable);"></div></div>
+        <p style="font-size:14px; color:var(--ink-700); margin:0; text-align:right;">12</p>
+      </div>
+      <div style="display:grid; grid-template-columns:120px 1fr 40px; align-items:center; gap:12px; margin-bottom:8px;">
+        <p style="font-size:14px; color:var(--ink-700); margin:0;">E-Waste</p>
+        <div style="height:18px; background:#EBE7DC; position:relative;"><div style="position:absolute; left:0; top:0; height:18px; width:36%; background:var(--cat-ewaste);"></div></div>
+        <p style="font-size:14px; color:var(--ink-700); margin:0; text-align:right;">9</p>
+      </div>
+      <div style="display:grid; grid-template-columns:120px 1fr 40px; align-items:center; gap:12px; margin-bottom:8px;">
+        <p style="font-size:14px; color:var(--ink-700); margin:0;">Landfill</p>
+        <div style="height:18px; background:#EBE7DC; position:relative;"><div style="position:absolute; left:0; top:0; height:18px; width:28%; background:var(--cat-landfill);"></div></div>
+        <p style="font-size:14px; color:var(--ink-700); margin:0; text-align:right;">7</p>
+      </div>
+      <div style="display:grid; grid-template-columns:120px 1fr 40px; align-items:center; gap:12px;">
+        <p style="font-size:14px; color:var(--ink-700); margin:0;">Reusable</p>
+        <div style="height:18px; background:#EBE7DC; position:relative;"><div style="position:absolute; left:0; top:0; height:18px; width:36%; background:var(--cat-reusable);"></div></div>
+        <p style="font-size:14px; color:var(--ink-700); margin:0; text-align:right;">9</p>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+html,body{margin:0;height:100%;overflow:hidden;background:#111}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#framewrap{width:1920px;height:1080px;transform-origin:center center}
+iframe{width:1920px;height:1080px;border:0;display:block}
+#ui{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#0008;color:#fff;padding:8px 14px;border-radius:20px;font-family:Arial}
+</style></head><body><div id="stage"><div id="framewrap"><iframe id="f"></iframe></div></div><div id="ui"></div><script>
+const slides=["01-cover","02-abstract","03-introduction","04-motivation","05-problem-statement","06-objectives","07-literature-review","08-research-gap","09-waste-rules-india","10-system-architecture","11-methodology","12-technologies","13-data-design","14-key-features","15-color-codes","16-challenges","17-results","18-statistics-dashboard","19-future-scope","20-conclusion"].map(s=>"slides/"+s+".html");
+let i=0,f=document.getElementById('f');
+function load(){f.src=slides[i];ui.textContent=(i+1)+" / "+slides.length;}
+function fit(){let s=Math.min(innerWidth/1920,innerHeight/1080);framewrap.style.transform="scale("+s+")";}
+onresize=fit;fit();load();
+addEventListener('keydown',e=>{if(e.key==="ArrowRight"&&i<slides.length-1){i++;load()} if(e.key==="ArrowLeft"&&i>0){i--;load()}});
+</script></body></html>

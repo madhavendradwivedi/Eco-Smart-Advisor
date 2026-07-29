@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Color Codes</title>
+<link rel="stylesheet" href="../assets/chrome.css" />
+</head>
+<body>
+<div class="slide-container">
+
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:80px; width:1200px; z-index:10;">
+    <div class="eyebrow">15 · Color Codes</div>
+    <h1 style="font-size:96px; line-height:0.95; font-weight:700; margin-top:18px; letter-spacing:-0.02em;">
+      Colour = <em style="color:var(--accent-leaf);">category</em>.
+    </h1>
+  </div>
+
+  <!-- Color legend: 5 swatches as full-width rows -->
+  <div data-object="true" data-object-type="textbox"
+       style="position:absolute; left:90px; top:380px; width:1740px; z-index:10;">
+    <div style="display:flex; flex-direction:column; gap:0;">
+
+      <!-- Row 1: Recyclable - Green -->
+      <div style="display:grid; grid-template-columns:180px 80px 1fr 240px; align-items:stretch; min-height:120px;">
+        <div style="background:var(--cat-recyclable); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-mono); font-size:13px; color:rgba(250,247,241,0.85); margin:0;">#2E7D32</p>
+          <p style="font-family:var(--font-display); font-size:22px; color:#FAF7F1; margin:6px 0 0; font-weight:700;">GREEN</p>
+        </div>
+        <div style="background:var(--cat-recyclable); opacity:0.25;"></div>
+        <div style="background:var(--bg-paper); padding:24px 28px;">
+          <h3 style="font-family:var(--font-display); font-size:32px; color:var(--ink-900); margin:0; font-weight:600;">Recyclable</h3>
+          <p style="font-size:18px; color:var(--ink-700); margin:8px 0 0; line-height:1.4;">Paper, cardboard, plastic, metals &mdash; things that can be re-processed.</p>
+        </div>
+        <div style="background:var(--cat-recyclable); display:flex; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-display); font-size:48px; font-weight:700; margin:0; line-height:1;">&#8635;</p>
+        </div>
+      </div>
+
+      <!-- Row 2: Compostable - Brown -->
+      <div style="display:grid; grid-template-columns:180px 80px 1fr 240px; align-items:stretch; min-height:120px;">
+        <div style="background:var(--cat-compostable); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-mono); font-size:13px; color:rgba(250,247,241,0.85); margin:0;">#6D4C2A</p>
+          <p style="font-family:var(--font-display); font-size:22px; color:#FAF7F1; margin:6px 0 0; font-weight:700;">BROWN</p>
+        </div>
+        <div style="background:var(--cat-compostable); opacity:0.25;"></div>
+        <div style="background:var(--bg-paper); padding:24px 28px;">
+          <h3 style="font-family:var(--font-display); font-size:32px; color:var(--ink-900); margin:0; font-weight:600;">Compostable</h3>
+          <p style="font-size:18px; color:var(--ink-700); margin:8px 0 0; line-height:1.4;">Food scraps, peelings, leaves &mdash; anything that decomposes naturally.</p>
+        </div>
+        <div style="background:var(--cat-compostable); display:flex; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-display); font-size:48px; font-weight:700; margin:0; line-height:1;">&#9752;</p>
+        </div>
+      </div>
+
+      <!-- Row 3: E-Waste - Red -->
+      <div style="display:grid; grid-template-columns:180px 80px 1fr 240px; align-items:stretch; min-height:120px;">
+        <div style="background:var(--cat-ewaste); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-mono); font-size:13px; color:rgba(250,247,241,0.85); margin:0;">#C62828</p>
+          <p style="font-family:var(--font-display); font-size:22px; color:#FAF7F1; margin:6px 0 0; font-weight:700;">RED</p>
+        </div>
+        <div style="background:var(--cat-ewaste); opacity:0.25;"></div>
+        <div style="background:var(--bg-paper); padding:24px 28px;">
+          <h3 style="font-family:var(--font-display); font-size:32px; color:var(--ink-900); margin:0; font-weight:600;">E-Waste</h3>
+          <p style="font-size:18px; color:var(--ink-700); margin:8px 0 0; line-height:1.4;">Batteries, chargers, circuit boards, displays &mdash; electronic items.</p>
+        </div>
+        <div style="background:var(--cat-ewaste); display:flex; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-display); font-size:48px; font-weight:700; margin:0; line-height:1;">&#9888;</p>
+        </div>
+      </div>
+
+      <!-- Row 4: Landfill - Grey -->
+      <div style="display:grid; grid-template-columns:180px 80px 1fr 240px; align-items:stretch; min-height:100px;">
+        <div style="background:var(--cat-landfill); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-mono); font-size:13px; color:rgba(250,247,241,0.85); margin:0;">#546E7A</p>
+          <p style="font-family:var(--font-display); font-size:22px; color:#FAF7F1; margin:6px 0 0; font-weight:700;">GREY</p>
+        </div>
+        <div style="background:var(--cat-landfill); opacity:0.4;"></div>
+        <div style="background:var(--bg-paper); padding:24px 28px;">
+          <h3 style="font-family:var(--font-display); font-size:32px; color:var(--ink-900); margin:0; font-weight:600;">Landfill</h3>
+          <p style="font-size:18px; color:var(--ink-700); margin:8px 0 0; line-height:1.4;">Items that cannot be recycled or composted &mdash; sent to landfill.</p>
+        </div>
+        <div style="background:var(--cat-landfill); display:flex; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-display); font-size:48px; font-weight:700; margin:0; line-height:1;">&#9632;</p>
+        </div>
+      </div>
+
+      <!-- Row 5: Reusable - Blue -->
+      <div style="display:grid; grid-template-columns:180px 80px 1fr 240px; align-items:stretch; min-height:100px;">
+        <div style="background:var(--cat-reusable); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-mono); font-size:13px; color:rgba(250,247,241,0.85); margin:0;">#1565C0</p>
+          <p style="font-family:var(--font-display); font-size:22px; color:#FAF7F1; margin:6px 0 0; font-weight:700;">BLUE</p>
+        </div>
+        <div style="background:var(--cat-reusable); opacity:0.2;"></div>
+        <div style="background:var(--bg-paper); padding:24px 28px;">
+          <h3 style="font-family:var(--font-display); font-size:32px; color:var(--ink-900); margin:0; font-weight:600;">Reusable</h3>
+          <p style="font-size:18px; color:var(--ink-700); margin:8px 0 0; line-height:1.4;">Bottles, jars, bags &mdash; items designed to be used again.</p>
+        </div>
+        <div style="background:var(--cat-reusable); display:flex; align-items:center; justify-content:center; color:#FAF7F1;">
+          <p style="font-family:var(--font-display); font-size:48px; font-weight:700; margin:0; line-height:1;">&#9851;</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
+</body>
+</html>
